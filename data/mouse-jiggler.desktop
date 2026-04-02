@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Mouse Jiggler
+Comment=Prevent screen lock by jiggling the mouse
+Exec=mouse-jiggler
+Icon=mouse-jiggler
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+Keywords=mouse;jiggle;screensaver;lock;prevent;

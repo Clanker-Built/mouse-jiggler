@@ -1,0 +1,4 @@
+bin/mouse-jiggler usr/bin
+jiggler.py usr/lib/mouse-jiggler
+data/mouse-jiggler.svg usr/share/icons/hicolor/scalable/apps
+data/mouse-jiggler.desktop usr/share/applications

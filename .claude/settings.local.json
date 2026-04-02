@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x:*)",
+      "Bash(cp \"/home/gcottrell/jiggler/Mouse Jiggler.desktop\" ~/Desktop/)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(python3 -c \"import gi; gi.require_version\\('Gtk', '3.0'\\); gi.require_version\\('AppIndicator3', '0.1'\\); print\\('AppIndicator3 available'\\)\")",
+      "Bash(python3 -c \"import pystray; print\\('pystray available'\\)\")",
+      "Bash(dpkg -l)",
+      "Bash(python3 -c \"import gi; gi.require_version\\('AyatanaAppIndicator3', '0.1'\\); print\\('AyatanaAppIndicator3 available'\\)\")",
+      "Bash(python3:*)"
+    ]
+  }
+}
