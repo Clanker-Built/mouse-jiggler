@@ -18,7 +18,7 @@ A lightweight GUI application for Linux that prevents screen lock and sleep by p
 ## Install from PPA
 
 ```bash
-sudo add-apt-repository ppa:Clanker-Built/mouse-jiggler
+sudo add-apt-repository ppa:gcottrell/mouse-jiggler
 sudo apt update
 sudo apt install mouse-jiggler
 ```
