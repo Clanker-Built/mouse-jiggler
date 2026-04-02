@@ -1,7 +1,7 @@
 Source: mouse-jiggler
 Section: utils
 Priority: optional
-Maintainer: Greg Cottrell <georgecottrell@email.com>
+Maintainer: George Cottrell <georgecottrell@email.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.6.2
 Homepage: https://github.com/Clanker-Built/mouse-jiggler

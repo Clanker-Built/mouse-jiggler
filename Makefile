@@ -1,6 +1,9 @@
 PREFIX ?= /usr
 DESTDIR ?=
 
+all:
+	@true
+
 install:
 	install -Dm755 bin/mouse-jiggler $(DESTDIR)$(PREFIX)/bin/mouse-jiggler
 	install -Dm644 jiggler.py $(DESTDIR)$(PREFIX)/lib/mouse-jiggler/jiggler.py

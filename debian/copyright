@@ -1,10 +1,10 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: mouse-jiggler
-Upstream-Contact: Greg Cottrell <georgecottrell@email.com>
+Upstream-Contact: George Cottrell <georgecottrell@email.com>
 Source: https://github.com/gcottrell/mouse-jiggler
 
 Files: *
-Copyright: 2026 Greg Cottrell
+Copyright: 2026 George Cottrell
 License: MIT
 
 License: MIT
